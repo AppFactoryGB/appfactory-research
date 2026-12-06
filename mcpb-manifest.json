@@ -1,0 +1,35 @@
+{
+  "manifest_version": "0.3",
+  "name": "appfactory-research",
+  "display_name": "AppFactory Research",
+  "version": "0.1.0",
+  "description": "Free App Store idea research and ASO: real search demand, niche scores, competitors, price ladders, name checks.",
+  "long_description": "Gives your AI assistant live App Store data to pick and validate an iOS app idea: chart sweeps across every category, App Store autocomplete demand, a 0-100 niche score with a GO/MAYBE/WEAK/REJECT verdict, competitor ratings and price ladders, unit economics and name availability. No API keys. Requires uv (https://docs.astral.sh/uv/).",
+  "author": {"name": "AppFactory", "email": "support@appfactory.uk", "url": "https://appfactory.uk"},
+  "homepage": "https://appfactory.uk/free",
+  "repository": {"type": "git", "url": "https://github.com/AppFactoryGB/appfactory-research"},
+  "support": "https://github.com/AppFactoryGB/appfactory-research/issues",
+  "license": "MIT",
+  "keywords": ["app-store", "aso", "ios", "app-ideas", "market-research"],
+  "server": {
+    "type": "python",
+    "entry_point": "server.py",
+    "mcp_config": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/AppFactoryGB/appfactory-research@v0.1.0", "appfactory-research"]
+    }
+  },
+  "tools": [
+    {"name": "idea_harvest", "description": "Sweep top-grossing and top-free charts for proven and rising ideas"},
+    {"name": "idea_evaluate", "description": "Full evidence bundle for one idea"},
+    {"name": "aso_search_hints", "description": "Real App Store autocomplete demand"},
+    {"name": "aso_niche_score", "description": "0-100 niche score with a verdict"},
+    {"name": "aso_fetch_competitors", "description": "Competitors for a term with ratings and prices"},
+    {"name": "aso_top_grossing", "description": "Top-grossing apps of a storefront and category"},
+    {"name": "aso_competitor_iap", "description": "A competitor's subscription price ladder"},
+    {"name": "aso_unit_economics", "description": "Margin and break-even from prices and AI cost"},
+    {"name": "aso_check_name", "description": "Is an App Store name free"},
+    {"name": "aso_find_available_name", "description": "First free name from a list"}
+  ],
+  "compatibility": {"platforms": ["darwin", "linux", "win32"]}
+}

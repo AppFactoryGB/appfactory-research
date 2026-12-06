@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "uk.appfactory/appfactory-research",
+  "title": "AppFactory Research",
+  "description": "Free App Store idea research and ASO: search demand, niche scores, competitors, price ladders.",
+  "websiteUrl": "https://appfactory.uk/free",
+  "repository": {"url": "https://github.com/AppFactoryGB/appfactory-research", "source": "github"},
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/AppFactoryGB/appfactory-research/releases/download/v0.1.0/appfactory-research-0.1.0.mcpb",
+      "fileSha256": "b62027490ae84575eb1c1d2b388cf0801c60958a9b6fff5a6560ca5494d2a0be",
+      "transport": {"type": "stdio"}
+    }
+  ]
+}
