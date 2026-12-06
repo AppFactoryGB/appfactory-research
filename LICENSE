@@ -1,18 +1,21 @@
-AppFactory Research Free License
+MIT License
 
-Copyright (c) 2026 AppFactory. All rights reserved.
+Copyright (c) 2026 AppFactory
 
-1. Grant. Anyone may install and use AppFactory Research (the "Software") free of
-   charge, on any number of computers, for personal or commercial work. Research
-   results and the apps you build from them belong to you.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-2. Restrictions. You may not sell, resell, sublicense or publish the Software or a
-   modified copy, or offer it as a hosted service. Share the download link
-   (https://appfactory.uk/free) instead of the file.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-3. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
-   It reads public Apple endpoints that can change without notice. You are
-   responsible for complying with Apple's terms.
-
-4. Limitation of liability. IN NO EVENT SHALL APPFACTORY BE LIABLE FOR ANY CLAIM,
-   DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

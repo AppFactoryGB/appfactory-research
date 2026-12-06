@@ -3,7 +3,11 @@
 A free MCP server that gives **Claude Code, Codex CLI, Gemini CLI, Cursor** or any MCP client real App Store
 data for choosing and validating an iOS app idea. No API keys, no account, no license.
 
-**Download (free, email only, no card): https://appfactory.uk/free**
+MIT licensed. One command to add it to Claude Code:
+
+```bash
+claude mcp add appfactory-research -- uvx --from git+https://github.com/AppFactoryGB/appfactory-research appfactory-research
+```
 
 ## What your agent can answer
 
@@ -21,15 +25,27 @@ data for choosing and validating an iOS app idea. No API keys, no account, no li
 
 ## Install
 
-Python 3.12+ and [uv](https://docs.astral.sh/uv/). Download the wheel from https://appfactory.uk/free, then:
+Needs [uv](https://docs.astral.sh/uv/) (Python 3.12+ is fetched by uv if missing).
 
 ```bash
-uv tool install ~/Downloads/appfactory_research-0.1.0-py3-none-any.whl
-claude mcp add appfactory-research -- appfactory-research     # Claude Code
-codex mcp add appfactory-research -- appfactory-research      # Codex CLI
+# Claude Code
+claude mcp add appfactory-research -- uvx --from git+https://github.com/AppFactoryGB/appfactory-research appfactory-research
+# Codex CLI
+codex mcp add appfactory-research -- uvx --from git+https://github.com/AppFactoryGB/appfactory-research appfactory-research
 ```
 
-Cursor and other clients: add a stdio server with the command `appfactory-research`.
+Cursor, Claude Desktop and other clients:
+
+```json
+{
+  "mcpServers": {
+    "appfactory-research": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/AppFactoryGB/appfactory-research", "appfactory-research"]
+    }
+  }
+}
+```
 
 ## Try these prompts
 
