@@ -34,7 +34,11 @@ claude mcp add appfactory-research -- uvx --from git+https://github.com/AppFacto
 codex mcp add appfactory-research -- uvx --from git+https://github.com/AppFactoryGB/appfactory-research appfactory-research
 ```
 
-Cursor, Claude Desktop and other clients:
+**Claude Desktop:** download [`appfactory-research-0.1.0.mcpb`](https://github.com/AppFactoryGB/appfactory-research/releases/latest) and open it.
+
+Listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=uk.appfactory) as `uk.appfactory/appfactory-research`.
+
+Cursor and other clients:
 
 ```json
 {
